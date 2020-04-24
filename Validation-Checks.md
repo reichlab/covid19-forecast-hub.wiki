@@ -2,8 +2,8 @@
 
 Validation of data in the [data-processed](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed) directory is performed by the function [test-formatting.py](https://github.com/reichlab/covid19-forecast-hub/blob/master/code/validation/test-formatting.py) using the [zoltpy](https://github.com/reichlab/zoltpy) function [validate_quantile_csv_file()](https://github.com/reichlab/zoltpy/blob/master/zoltpy/quantile.py). That function does these checks:
 
-- validate header (checks for required columns)
-- validates csv rows:
+- validates header (checks for required columns)
+- validates csv rows at the row level:
     - checks each row has same # cells as header
     - validates location as FIPS code: '01' through '95', and 'US'
     - validates target name
