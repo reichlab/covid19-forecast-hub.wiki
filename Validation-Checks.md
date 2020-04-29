@@ -16,7 +16,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - validates `forecast_date` and `target_end_date` format
     - validates "__ day ahead" or "__ week ahead" step ahead increments are integers
     - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
-- validates quantiles and values:
+- validates quantiles and values (i.e,. at the prediction level):
     - checks for more than one point value for the same target_name, location_fips
     - checks the number of elements in the `quantile` and `value` vectors should be identical
     - checks the data type of the `quantile` column (int or float)
