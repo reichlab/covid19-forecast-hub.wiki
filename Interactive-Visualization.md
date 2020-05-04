@@ -1,5 +1,5 @@
-* [Building Locally](#building-the-visualization-locally)
-* [Viewing Locally](#serving-the-visualization-locally)
+* [Building Locally](#building-locally)
+* [Viewing Locally](#viewing-locally)
 
 <a href = "https://reichlab.io/covid19-forecast-hub/">
  <img src="https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/chart.png" width="500" alt="chart">
