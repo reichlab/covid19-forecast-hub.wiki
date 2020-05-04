@@ -6,7 +6,7 @@
 </a>
 
 ## About
-The interactive visualization was made with [d3-foresight](https://github.com/reichlab/d3-foresight) a [D3.js](https://d3js.org/) package built by the Reich Lab. 
+The interactive visualization was based on [d3-foresight](https://github.com/reichlab/d3-foresight) a [D3.js](https://d3js.org/) package built by the Reich Lab. Some custom package configurations were made and the adapted d3-foresight package is called [covid-d3-foresight](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/covid-d3-foresight).
 
 ## Building locally
 ```
