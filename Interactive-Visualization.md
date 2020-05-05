@@ -1,5 +1,6 @@
-* [Building Locally](#building-locally)
-* [Viewing Locally](#viewing-locally)
+* [Step 0: One Time Set Up](#step-0-one-time-Setup-on-Mac)
+* [Step 1: Building Locally](#step-1-building-locally)
+* [Step 2: Viewing Locally](#step-2-viewing-locally)
 
 <a href = "https://reichlab.io/covid19-forecast-hub/">
  <img src="https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/chart.png" width="500" alt="chart">
@@ -23,7 +24,7 @@ These are automatically installed when you run the [one time setup](#one-time-se
 * [urllib3](https://pypi.org/project/urllib3/)
 * [selenium](https://pypi.org/project/selenium/)
 
-## One time Setup on Mac
+## Step 0: One time Setup on Mac
 1. Install [Homebrew](https://treehouse.github.io/installation-guides/mac/homebrew)
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 1. Install python3 ```brew install python3```
@@ -31,7 +32,7 @@ These are automatically installed when you run the [one time setup](#one-time-se
 1. Run one-time setup ```bash ./visuliazation/one-time-setup.sh```
 
 
-## Building locally
+## Step 1: Building locally
 ```
 cd ./visualization
 bash ./0-init-vis.sh
@@ -44,7 +45,7 @@ bash ./1-patch-vis.sh
 bash ./2-build-vis.sh
 ```
 
-## Viewing locally 
+## Step 2: Viewing locally 
 If you have Python 2.x:
 ```
 cd ./visualization/vis-master/dist
