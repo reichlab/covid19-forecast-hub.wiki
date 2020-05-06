@@ -8,14 +8,20 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - checks each row has same # columns as header
     - validates location as FIPS code per [state_fips_codes.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/template/state_fips_codes.csv)
     - validates target name:
-        `paste(1:130, "day ahead inc death")`
-        `paste(1:130, "day ahead cum death")`
-        `paste(0:20, "wk ahead inc death")`
-        `paste(0:20, "wk ahead cum death")`
-        `paste(0:130, "day ahead inc hosp")`
+        ```r
+        paste(0:130, "day ahead inc death")
+        paste(0:130, "day ahead cum death")
+        paste(1:20,  "wk ahead inc death")
+        paste(1:20,  "wk ahead cum death")
+        paste(0:130, "day ahead inc hosp")
+        ```
     - validates `forecast_date` and `target_end_date` format
     - validates "__ day ahead" or "__ week ahead" step ahead increments are integers
     - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
+    - validates quantiles are in these 23 values:
+        ```r
+        c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
+        ```
 - validates quantiles and values (i.e,. at the prediction level):
     - checks for more than one point value for the same target_name, location_fips
     - checks the number of elements in the `quantile` and `value` vectors should be identical
