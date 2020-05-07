@@ -1,4 +1,4 @@
-# Running Validations Locally
+## Running Validations Locally
 
 ### For Mac
 1. Install Python3.x https://www.python.org/downloads/
@@ -14,7 +14,7 @@ pip3 install git+https://github.com/reichlab/zoltpy/
 ```
 5. Validate with `python3 code/validation/test-formatting.py`
 
-# Current Validation checks
+## Current Validation checks
 
 Validation of data in the [data-processed](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed) directory is performed by the function [test-formatting.py](https://github.com/reichlab/covid19-forecast-hub/blob/master/code/validation/test-formatting.py) using the [zoltpy](https://github.com/reichlab/zoltpy) function [validate_quantile_csv_file()](https://github.com/reichlab/zoltpy/blob/master/zoltpy/quantile.py). That function does these checks:
 
