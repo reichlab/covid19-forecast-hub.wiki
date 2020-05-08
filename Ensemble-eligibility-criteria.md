@@ -8,6 +8,7 @@ To be included in the state or national ensemble, models must meet the following
      - the 10th quantile of the 1-week-ahead forecast must be above the last observed data for a given location.
      - when quantiles are ordered (low to high) their corresponding values must be non-decreasing.
  - Models must provide the complete set of quantiles: `c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)`
+ - For teams providing multiple models, only one model will be included in the ensemble. Teams are encouraged to indicate which model should be considered for inclusion in the ensemble. Otherwise, model developers will choose one to include.
 
 ### May 4, 2020
  - Models must be submitted by 6pm ET on Monday May 4. For this week only, we extended to about 9pm ET.
