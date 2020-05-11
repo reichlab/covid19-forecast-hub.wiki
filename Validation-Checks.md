@@ -1,6 +1,7 @@
 ## Running Validations Locally
 
 ### For Mac
+
 1. Install Python3.x https://www.python.org/downloads/
 1. Clone the repository git clone https://github.com/reichlab/covid19-forecast-hub.git
 1. Add your files to `data-processed/<TeamName>-<ModelName>`
@@ -13,6 +14,7 @@ pip3 install pandas pymmwr click requests urllib3 selenium webdriver-manager
 pip3 install git+https://github.com/reichlab/zoltpy/
 ```
 5. Validate with `python3 code/validation/test-formatting.py`
+
 
 ## Current Validation checks
 
@@ -39,8 +41,6 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
         c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
         ```
 - validates quantiles and values (i.e,. at the prediction level):
-    - checks for more than one point value for the same target_name, location_fips
-    - checks the number of elements in the `quantile` and `value` vectors should be identical
     - checks the data type of the `quantile` column (int or float)
     - checks entries in the `quantile` column must be numbers in [0, 1]
     - checks that elements in the `quantile` are unique
