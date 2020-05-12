@@ -28,7 +28,20 @@ These are automatically installed when you run the [one time setup](#one-time-se
 1. Install [Homebrew](https://treehouse.github.io/installation-guides/mac/homebrew)
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 1. Install python3 ```brew install python3```
-1. Install node ```brew install node```
+1. Install node 
+```
+# Uninstall Node if you have it
+brew uninstall --ignore-dependencies node
+brew uninstall --force node
+
+# Install NVM
+brew update
+brew install nvm
+
+# Install Node v7.10.1
+nvm install 7.10.1
+nvm use 7.10.1
+```
 1. Install yarn ```brew install yarn```
 1. Run one-time setup 
 ```
