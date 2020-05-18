@@ -25,7 +25,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - includes: `team_name`,`team_abbr`, `model_name`, `model_abbr`, `methods`
     - `methods` is under 200 characters
     - `forecast_startdate` is date
-    - `this_model_is_an_ensemble` and `this_model_is_unconditional` are Booleans
+    - `this_model_is_an_ensemble` and `this_model_is_unconditional` are boolean
     - `model_name` and `model_abbr` are unique (every model must have a unique name)
 - validates header
     - checks for required columns: `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) plus these covid19 ones: `forecast_date`, `target_end_date`
