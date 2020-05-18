@@ -20,6 +20,13 @@ pip3 install git+https://github.com/reichlab/zoltpy/
 
 Validation of data in the [data-processed](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed) directory is performed by the function [test-formatting.py](https://github.com/reichlab/covid19-forecast-hub/blob/master/code/validation/test-formatting.py) using the [zoltpy](https://github.com/reichlab/zoltpy) function [validate_quantile_csv_file()](https://github.com/reichlab/zoltpy/blob/master/zoltpy/quantile.py). That function does these checks:
 
+- validates **metadata** (In progress)
+    - proper [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
+    - includes: `team_name`,`team_abbr`, `model_name`, `model_abbr`, `methods`
+    - `methods` is under 200 characters
+    - `forecast_startdate` is date
+    - `this_model_is_an_ensemble` and `this_model_is_unconditional` are Booleans
+    - `model_name` and `model_abbr` are unique (every model must have a unique name)
 - validates header
     - checks for required columns: `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) plus these covid19 ones: `forecast_date`, `target_end_date`
 - validates csv rows at the row level:
