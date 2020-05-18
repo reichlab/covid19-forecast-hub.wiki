@@ -40,11 +40,10 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
         ```r
         c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
         ```
+    - checks `quantile` must be an int or float in [0, 1]
+    - checks `value` must be an int or float
 - validates quantiles and values (i.e,. at the prediction level):
-    - checks the data type of the `quantile` column (int or float)
-    - checks entries in the `quantile` column must be numbers in [0, 1]
-    - checks that elements in the `quantile` are unique
-    - checks that the data format of the `value` column (int or float)
     - checks that entries in `value` must be non-decreasing as quantiles increase
+    - checks that elements in the `quantile` are unique
 - validates quantiles as a group:
     - there must be exactly one point prediction for each `location/target` pair
