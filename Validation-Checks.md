@@ -10,7 +10,7 @@
 sudo easy_install pip
 pip3 install --upgrade setuptools
 pip3 install --upgrade pip
-pip3 install pandas pymmwr click requests urllib3 selenium webdriver-manager
+pip3 install pandas pymmwr click requests urllib3 selenium webdriver-manager python-dateutil pyyaml numpy
 pip3 install git+https://github.com/reichlab/zoltpy/
 ```
 5. Validate with `python3 code/validation/test-formatting.py`
