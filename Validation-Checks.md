@@ -32,7 +32,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - checks for required columns: `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) plus these covid19 ones: `forecast_date`, `target_end_date`
 - validates csv rows at the row level:
     - checks each row has same # columns as header
-    - validates location as FIPS code per [locations.csv](data-locations/locations.csv)
+    - requires `location` be in [locations.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv)
     - validates target name:
         ```r
         paste(0:130, "day ahead inc death")
