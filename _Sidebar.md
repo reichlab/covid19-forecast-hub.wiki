@@ -10,5 +10,6 @@
    * [Building the Visualization Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally)
    * [Building the Visualization with Docker](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-Visualization-with-Docker)
 * Developer
+   * [Developer Task Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Developer)
    * [Accepting a PR from a New Team](https://github.com/reichlab/covid19-forecast-hub/wiki/Accepting-a-PR-from-a-new-team)
    * [Deploying the Visualization](https://github.com/reichlab/covid19-forecast-hub/wiki/Deploying-the-Visualization)
