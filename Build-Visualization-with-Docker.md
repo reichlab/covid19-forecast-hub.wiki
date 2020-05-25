@@ -5,7 +5,7 @@ Download this Dockerfile and build the container using the `docker build` comman
 ```
 mkdir covid19-forecast-hub
 cd covid19-forecast-hub
-wget https://raw.githubusercontent.com/reichlab/covid19-forecast-hub/master/docker/Dockerfile
+wget https://raw.githubusercontent.com/reichlab/covid19-forecast-hub/master/
 docker build -t covid19-forecast-hub .
 ```
 
