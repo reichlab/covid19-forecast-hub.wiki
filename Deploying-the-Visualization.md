@@ -1,5 +1,5 @@
 ## Deploying the Interactive Visualization
-1. [Build the visualization locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Interactive-Visualization#step-1-building-locally)
+1. [Build the visualization locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally)
 2. [Check the local build](https://github.com/reichlab/covid19-forecast-hub/wiki/Interactive-Visualization#step-2-viewing-locally) of the visualization 
 3. Push new visualization to master
 ```
