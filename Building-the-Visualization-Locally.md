@@ -28,17 +28,10 @@ These are automatically installed when you run the [one time setup](#one-time-se
 1. Install [Homebrew](https://treehouse.github.io/installation-guides/mac/homebrew)
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 1. Install python3 ```brew install python3```
-1. Install node 
+1. [Install node using nvm](https://medium.com/@jamesauble/install-nvm-on-mac-with-brew-adb921fb92cc)
+1. Use Node 7
 ```
-# Uninstall Node if you have it
-brew uninstall --ignore-dependencies node
-brew uninstall --force node
-
-# Install NVM
-brew update
-brew install nvm
-
-# Install Node v7.10.1
+# Install and use Node v7.10.1
 nvm install 7.10.1
 nvm use 7.10.1
 ```
