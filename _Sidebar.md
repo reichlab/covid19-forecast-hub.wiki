@@ -6,6 +6,8 @@
    * [Troubleshooting PRs](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests)
 * Validating Forecasts
    * [Validation Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks)
+* Truth Data
+   * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
 * Building the Visualization
    * [Building the Visualization Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally)
    * [Building the Visualization with Docker](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-Visualization-with-Docker)
