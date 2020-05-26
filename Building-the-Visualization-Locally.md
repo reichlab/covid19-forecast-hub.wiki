@@ -35,8 +35,8 @@ These are automatically installed when you run the [one time setup](#one-time-se
 nvm install 7.10.1
 nvm use 7.10.1
 ```
-1. Install yarn ```brew install yarn```
-1. Run one-time setup 
+5. Install yarn ```brew install yarn```
+6. Run one-time setup 
 ```
 cd ./visualization
 bash ./one-time-setup.sh
