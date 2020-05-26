@@ -1,7 +1,7 @@
 ### Truth Data Source
 The visualization aggregates [daily reports containing death data from the JHU CSSE group](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv) as the gold standard reference data for deaths in the US. 
 
-### Daily Truth Data Reporting
+### Daily Truth Data `CSV`s
 We aggregate and format both [Cumulative Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Cumulative%20Deaths.csv) and [Incident Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Incident%20Deaths.csv) truth data from the JHU CSSE group. Although these `csv`s are not explicitly used in the visualization code, they match the "Actual" line in the visualization. This [python script creates](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/get-truth-data.py) these truth data csvs.
 
 ### Visualization Truth Data
