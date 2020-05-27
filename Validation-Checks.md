@@ -42,7 +42,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
         paste(0:130, "day ahead inc hosp")
         ```
     - validates `forecast_date` and `target_end_date` format
-    - validates "__ day ahead" or "__ week ahead" step ahead increments are integers
+    - validates that # in "# day ahead" or "# week ahead" are integers
     - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
     - validates quantiles are in these 23 values:
         ```r
