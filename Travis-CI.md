@@ -6,7 +6,7 @@ We automate a lot of this project with the help of [Travis CI](https://travis-ci
 1. Go to: https://travis-ci.com/github/reichlab/covid19-forecast-hub
 
 ### How Travis CI works
-Travis first looks at the [.travis.yml(https://github.com/reichlab/covid19-forecast-hub/blob/master/.travis.yml) file in the root directory and spins up a VM with Travis servers to perform a series of tasks that we determine. 
+Travis first looks at the [.travis.yml](https://github.com/reichlab/covid19-forecast-hub/blob/master/.travis.yml) file in the root directory and spins up a VM with Travis servers to perform a series of tasks that we determine. 
 
 
 ### `.travis.yml` File
