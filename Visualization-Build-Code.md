@@ -153,5 +153,3 @@ To be able to see all of your console.log statements and have a live-reload of e
 cd ./vis-master
 yarn run dev
 ```
-```
-
