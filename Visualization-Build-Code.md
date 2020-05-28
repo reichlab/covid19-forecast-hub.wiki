@@ -1,5 +1,12 @@
-The visualization can be [built with these commands](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally#step-1-building-locally). This page will do a deeper-dive into the visualization build code. 
+# Navigating this Page
+#### [Visualization Code Description](#visualization-code-description)
+* [1. `bash ./0-init-vis.sh`](#1-bash-0-init-vissh)
+* [2. `bash ./2-mac-build-vis.sh`](#2-bash-2-mac-build-vissh)
+#### [Debugging the Visualization](#debugging-the-visualization-1)
+#### [Editing the Visualization D3](#editing-the-visualization-d3-1)
 
+# Visualization Code Description
+The visualization can be [built with these commands](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally#step-1-building-locally). This page will do a deeper-dive into the visualization build code.
 ## 1. `bash ./0-init-vis.sh`
 ```
 yarn
@@ -87,4 +94,64 @@ yarn run build
 ```
 This builds the website with `node --max_old_space_size=6000 build/build.js`. This build bundles scripts with [webpack](https://webpack.js.org/). The final visulization files are all in `./vis-master/dist`. You can locally host the site by navigating to this directory and running a localhost server of your choice (I like using [live-server](https://www.google.com/search?q=live-server&oq=live-server&aqs=chrome..69i57j69i59j69i60.1260j0j7&sourceid=chrome&ie=UTF-8)).
 
-## Debugging the Visualization
+# Debugging the Visualization
+The **first place to look in any visualization bugs is the data itself.** The issues is most likely not a D3 issue unless the D3 code has been recently changed. Here are some common errors that may occur with the visualization data.
+
+### Model does not show in the legend
+This is most likely because it was previously removed with the `rm -r ./data/Cumulative\ Deaths/Team-Model` remove statements in `bash ./0-init-vis.sh`. Check if this is the case. 
+
+### Model shows in legend but is always greyed out
+* Make sure that the model has the target (1/2/3/4 wk ahead cumulative/incident deaths), location (some models only forecast one state), and quantile (`0.025`, `0.25`, `0.75`, `0.975`, and point) that you are trying to visualize in it's raw data in the `./data-processed` folder.
+* Check the visualization data by looking into the forecasts in the `./vis-master/data` folder
+* If the `./data-processed` forecasts have the expected forecast but the `./vis-master/data` forecasts do not, double check the filtering is working correctly in `python3 ./scripts/convert-forecasts.py`
+* Make sure you are looking at the correct epiweek. See below [note on epiweeks](#the-forecast-is-not-lining-up-with-the-correct-epiweek).
+
+### The forecast is not lining up with the correct epiweek.
+Make sure you have a good understanding of how we determine which forecast is a part of which epiweek.
+* If the forecast is made Tuesday of last week - Monday of this week: It is for this epiweek
+* If the forecast is made Tuesday of this week - Monday of next week: It is for next epiweek
+
+Overall, we have a strict Monday cutoff for all forecasts visualized for this week.
+
+### A new model came in and suddenly the visualization went blank
+Make sure the model has point values. Also, make sure the new model does not take on the same name/abbreviation as any other model. This SHOULD be validated, but perhaps something slipped under the cracks. Forecasts with no explicit point values or duplicate names/abbreviations will completely break the visualization.
+
+### Model keeps changing color and placement in legend
+This is a known bug. Would be a good issue for future work.
+
+### Model name or abbreviation on legend is "NaN"
+This means the metadata foes not have the correct model name and model abbreviation fields. Double check the model metadata.
+
+# Editing the Visualization D3
+The visualization was build with [D3.js](https://d3js.org/). 
+
+The D3 code is broken up into two parts:
+1. [covid-d3-foresight](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/covid-d3-foresight) - main code for the time series visualization
+1. [./vis-master/src](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/src) - main code for the choropleth and rendered views. This uses components from covid-d3-foresight to build the views.
+
+Specifically, these are the objects imported from covid-d3-foresight
+
+```
+import {
+  TimeChart,
+  DistributionChart, # this isn't really used
+  events
+} from '../../covid-d3-foresight/dist/d3-foresight'
+```
+
+### Editing `covid-d3-foresight`
+If a change needs to be made to `covid-d3-foresight`, you must first make the change and then re-build the library with these commands:
+```
+cd ./vis-master/covid-d3-foresight
+npx webpack --config webpack.config.js
+```
+Then, the changes will be reflected on the visualization dev server.
+
+### Debugging the visualization with a dev server
+To be able to see all of your console.log statements and have a live-reload of edits, do this command:
+```
+cd ./vis-master
+yarn run dev
+```
+```
+
