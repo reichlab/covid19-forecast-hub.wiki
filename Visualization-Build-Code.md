@@ -40,4 +40,34 @@ rm -rf ./vis-master/data
 mv ./data ./vis-master
 ```
 This script replaces the `./vis-master/data` directory with the new data in `./visualization/data`. All other visualization code will be executed in `./vis-master`.
+```
+cd ./vis-master
+npm install # install ./vis-master yarn dependencies
+yarn # install ./vis-master npm dependencies
+```
+This installs dependencies in `./vis-master`
+```
+yarn run parse # Parse visualization data to json
+```
+This script ultimately parses through the `./vis-master/data` to create [these visualization data](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/src/assets/data) These JSONs are the data that are rendered in the D3 visualization. Here are the high-level steps of this script:
+1. [./vis-master/scripts/parse.js](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/scripts/parse.js) is executed
+    * creates `./src/assets/data/metadata.json` which is used to configure the visualization config. It is not pushed to github.
+1. [node scripts/parse-season.js Cumulative Deaths](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/scripts/parse-season.js) is executed
+    * creates [./vis-master/src/assets/data/season-latest.json](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/src/assets/data/season-latest.json)
+        * This combines the [Cumulative Deaths truth data](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/covid-csv-tools/dist/truth/Cumulative%20Deaths.json) with the Cumulative Death forecasts in `./vis-master/data/Cumulative-Deaths`.
+        * `parse-season.js` uses an adapted  JavaScript Library called [covid-csv-tools](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/covid-csv-tools) to do much of it's data processing. Much of that data processing script can be found in [csv.js](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/covid-csv-tools/dist/csv.js)
+1. [node scripts/parse-season.js Incident Deaths](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/scripts/parse-season.js) is executed.
+     * creates [./vis-master/src/assets/data/season-Incident Deaths.json](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/src/assets/data/season-Incident%20Deaths.json)
+     * follows the same process as step 2
+1. The visualization is now ready to view locally. This is the end of `bash ./0-init-vis.sh`.
 
+## 2. `bash ./2-mac-build-vis.sh`
+This script is much simpler. It does some last formatting updates, and then builds the visualization with web pack. Thankfully, this script never fails if `bash ./0-init-vis.sh` runs correctly with the proper data.
+```
+# Change branding and metadata of website
+cp ./config.yaml ./vis-master/config.yaml
+```
+This script changes some of the branding on the website, for example the website title and description.
+```
+
+## Debugging the Visualization
