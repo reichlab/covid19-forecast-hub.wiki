@@ -43,7 +43,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
         paste(1:20,  "wk ahead cum death")
         paste(0:130, "day ahead inc hosp")
         ```
-    - the # in "# day ahead" or "# week ahead" must be integers (duplicate)
+    - the # in "# day ahead" or "# week ahead" must be integers (redundant)
     - `forecast_date` and `target_end_date` must be in YYYY-MM-DD format
     - `quantile` must be in 
         ```r
