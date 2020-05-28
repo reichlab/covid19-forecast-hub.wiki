@@ -15,3 +15,4 @@
    * [Developer Task Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Developer)
    * [Accepting a PR from a New Team](https://github.com/reichlab/covid19-forecast-hub/wiki/Accepting-a-PR-from-a-new-team)
    * [Deploying the Visualization](https://github.com/reichlab/covid19-forecast-hub/wiki/Deploying-the-Visualization)
+   * [Maintaining the Visualization](https://github.com/reichlab/covid19-forecast-hub/wiki/Visualization-Build-Code)
