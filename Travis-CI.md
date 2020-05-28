@@ -17,12 +17,12 @@ The mandatory Travis set up file which is run at every build automatically. In o
 ### `travis-main.sh`
 A bash script that executes a series of scripts to:
 * **Validate the incoming data** (`source ./travis/validate-data.sh`)
-    * **Runs at:** `every build on master`
+    * Runs at: `every build on master`
 * **Update the truth data** (`bash ./travis/update-truth.sh`) 
-    * **Runs at:** `cron job @ 6:30am`
+    * Runs at: `cron job @ 6:30am`
 * **Upload forecasts to zoltar** (`bash ./travis/upload-to-zoltar.sh`)
-    * **Runs at:** `every merged pull request`
+    * Runs at: `every merged pull request`
 * **Update already validated files** (`cp ./code/validation/locally_validated_files.csv ./code/validation/validated_files.csv`)
-    * **Runs at:** `every build except PRs`
+    * Runs at: `every build except PRs`
 
 All scripts run on Travis can be found in [./travis/](https://github.com/reichlab/covid19-forecast-hub/tree/master/travis)
