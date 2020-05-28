@@ -69,5 +69,22 @@ cp ./config.yaml ./vis-master/config.yaml
 ```
 This script changes some of the branding on the website, for example the website title and description.
 ```
+# Clean footer
+sed -i "" '/.modal#dis/,/footer.modal-card/d' ./src/components/Foot.vue
+sed -ni "" '/and dis/{s/.*//;x;d;};x;p;${x;p;}' ./src/components/Foot.vue
+sed -i "" '/let showModa/,/})$/d' ./src/components/Foot.vue
+
+# Clean navbar
+sed -i "" '/a($/,/logo")$/d' ./src/components/Navbar.vue
+sed -i "" '/padding-left/,/border-left-width/d' ./src/components/Navbar.vue
+sed -i "" '/href="branding.tweetUrl"/,/span Tweet/d' ./src/components/Navbar.vue
+sed -i "" 's/span.brand.title-text {{ branding.title }}/a.brand.title-text(v-bind:href="branding.parentUrl") {{ branding.title }}/'\
+    ./src/components/Navbar.vue
+```
+These scripts make minor updates to the footer and navbar of the visualization.
+```
+yarn run build
+```
+This builds the website with `node --max_old_space_size=6000 build/build.js`. This build bundles scripts with [webpack](https://webpack.js.org/). The final visulization files are all in `./vis-master/dist`. You can locally host the site by navigating to this directory and running a localhost server of your choice (I like using [live-server](https://www.google.com/search?q=live-server&oq=live-server&aqs=chrome..69i57j69i59j69i60.1260j0j7&sourceid=chrome&ie=UTF-8)).
 
 ## Debugging the Visualization
