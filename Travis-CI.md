@@ -24,5 +24,7 @@ A bash script that executes a series of scripts to:
     * Runs at: `every merged pull request`
 * **Update already validated files** (`cp ./code/validation/locally_validated_files.csv ./code/validation/validated_files.csv`)
     * Runs at: `every build except PRs`
+* **Test uploading forecasts to zoltar**
+    * Runs at: `any commit with "test zoltar upload" in the message`
 
 All scripts run on Travis can be found in [./travis/](https://github.com/reichlab/covid19-forecast-hub/tree/master/travis)
