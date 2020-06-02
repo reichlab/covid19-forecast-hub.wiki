@@ -20,7 +20,7 @@ pip3 install git+https://github.com/reichlab/zoltpy/
 
 Validation of data in the [data-processed](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed) directory is performed by the function [test-formatting.py](https://github.com/reichlab/covid19-forecast-hub/blob/master/code/validation/test-formatting.py) using the [zoltpy](https://github.com/reichlab/zoltpy) function [validate_quantile_csv_file()](https://github.com/reichlab/zoltpy/blob/master/zoltpy/quantile.py). That function does these checks:
 
-- **metadata** checks (In progress)
+1. **metadata** checks (In progress)
     - metadata file must have proper [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
     - metadata must include `team_name`,`team_abbr`, `model_name`, `model_abbr`, `methods`
     - `team_name` needs to be distinct from any already existing `team_name`
@@ -31,7 +31,7 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - `forecast_startdate` is date
     - `this_model_is_an_ensemble` and `this_model_is_unconditional` are lowercase boolean
 
-- **forecast** checks
+1. **forecast** checks
     - header must include `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) and `forecast_date`, `target_end_date`
     - each row must have the same number of columns as header
     - `location` must be in [locations.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv)
@@ -52,10 +52,11 @@ Validation of data in the [data-processed](https://github.com/reichlab/covid19-f
     - checks `quantile` must be an int or float in [0, 1]
     - checks `value` must be an int or float
 
+1. validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
 
-- validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
-- validates quantiles and values (i.e,. at the prediction level):
+1. validates quantiles and values (i.e,. at the prediction level):
     - checks that entries in `value` must be non-decreasing as quantiles increase
     - checks that elements in the `quantile` are unique
-- validates quantiles as a group:
+
+1. validates quantiles as a group:
     - there must be exactly one point prediction for each `location/target` pair
