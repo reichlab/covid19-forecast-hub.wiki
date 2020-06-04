@@ -1,5 +1,3 @@
-## Running Checks Locally
-
 ### For Mac
 
 1. Install Python3.x https://www.python.org/downloads/
