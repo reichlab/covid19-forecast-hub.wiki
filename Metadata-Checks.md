@@ -1,1 +1,9 @@
-asdf
+- metadata file must have proper [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
+- metadata must include `team_name`,`team_abbr`, `model_name`, `model_abbr`, `methods`
+- `team_name` needs to be distinct from any already existing `team_name`
+- `team_abbr` needs to be distinct from any already existing `team_abbr`
+- `model_name` needs to be distinct from any already existing `model_name`
+- `model_abbr` needs to be distinct from any already existing `model_abbr`
+- `methods` is under 200 characters
+- `forecast_startdate` is date
+- `this_model_is_an_ensemble` and `this_model_is_unconditional` are lowercase boolean
