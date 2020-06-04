@@ -7,7 +7,7 @@
 * Data Validation
    * [Metadata Checks]()
    * [Forecast Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks)
-   * [Running Checks Locally]()
+   * [Running Checks Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Running-Checks-Locally)
 * Truth Data
    * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
 * Building the Visualization
