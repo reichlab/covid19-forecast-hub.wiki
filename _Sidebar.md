@@ -6,7 +6,7 @@
    * [Troubleshooting PRs](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests)
 * Data Validation
    * [Metadata Checks]()
-   * [Forecast Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks)
+   * [Forecast Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Forecast-Checks)
    * [Running Checks Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Running-Checks-Locally)
 * Truth Data
    * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
