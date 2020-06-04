@@ -4,8 +4,10 @@
    * [PR Protocols](https://github.com/reichlab/covid19-forecast-hub/wiki/Pull-request-protocols)
    * [Ensemble Eligibility Criteria](https://github.com/reichlab/covid19-forecast-hub/wiki/Ensemble-eligibility-criteria)
    * [Troubleshooting PRs](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests)
-* Validating Forecasts
-   * [Validation Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks)
+* Data Validation
+   * [Metadata Checks]()
+   * [Forecast Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks)
+   * [Running Checks Locally]()
 * Truth Data
    * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
 * Building the Visualization
