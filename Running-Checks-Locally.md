@@ -1,4 +1,4 @@
-## Running Validations Locally
+## Running Checks Locally
 
 ### For Mac
 
