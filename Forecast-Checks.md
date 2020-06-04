@@ -1,4 +1,4 @@
-## **forecast** checks
+
     - header must include `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) and `forecast_date`, `target_end_date`
     - each row must have the same number of columns as header
     - `location` must be in [locations.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv)
