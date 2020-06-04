@@ -5,7 +5,7 @@
    * [Ensemble Eligibility Criteria](https://github.com/reichlab/covid19-forecast-hub/wiki/Ensemble-eligibility-criteria)
    * [Troubleshooting PRs](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests)
 * Data Validation
-   * [Metadata Checks]()
+   * [Metadata Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Metadata-Checks)
    * [Forecast Checks](https://github.com/reichlab/covid19-forecast-hub/wiki/Forecast-Checks)
    * [Running Checks Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Running-Checks-Locally)
 * Truth Data
