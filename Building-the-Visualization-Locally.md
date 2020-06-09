@@ -29,11 +29,11 @@ These are automatically installed when you run the [one time setup](#one-time-se
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 1. Install python3 ```brew install python3```
 1. [Install node using nvm](https://medium.com/@jamesauble/install-nvm-on-mac-with-brew-adb921fb92cc)
-1. Use Node 7
+1. Use Node 10.2
 ```
-# Install and use Node v7.10.1
-nvm install 7.10.1
-nvm use 7.10.1
+# Install and use Node v10.2
+nvm install 10.2
+nvm use 10.2
 ```
 5. Install yarn ```brew install yarn```
 6. Run one-time setup 
@@ -45,22 +45,18 @@ bash ./one-time-setup.sh
 
 ## Step 1: Building locally
 ```
-cd ./visualization
-bash ./0-init-vis.sh
 
 # if on mac
-bash ./2-mac-build-vis.sh
+npm run build-viz-mac
 
 # if on linux
-bash ./1-patch-vis.sh
-bash ./2-build-vis.sh
+npm run build-viz-linux
 ```
 
 ## Step 2: Viewing locally 
 If you have Python 2.x:
 ```
 cd ./visualization/vis-master/dist
-python -m SimpleHTTPServer
 ```
 
 If you have Python 3.x:
