@@ -18,6 +18,7 @@ git fetch origin master
 git checkout origin/master  -- ./visualization/vis-master/dist
 cd ./visualization/vis-master
 cp -r ./dist/* ../../
+rm -rf ./dist/ # remove the dist folder here as it is not needed!
 ```
 6. check the visualization on github pages. THIS WILL be the visualization that is deployed, so make sure it's working!
 ```
