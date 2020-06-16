@@ -15,10 +15,12 @@ git checkout gh-pages
 5. Pull the `./visualization/vis-master/dist` visualization build to the gh-pages branch **follow these commands exactly. You cannot use git pull**. This will add your new visualization files to `./visualization/vis-master/dist` and then you will copy those files to the root directory for deployment.
 ```
 git fetch origin master
+rm -rf ./* # remove all current contents of the folder
 git checkout origin/master  -- ./visualization/vis-master/dist
 cd ./visualization/vis-master
 cp -r ./dist/* ../../
-rm -rf ./dist/ # remove the dist folder here as it is not needed!
+cd ../..
+rm -rf ./visualization # remove the visualization folder here as it is not needed!
 ```
 6. check the visualization on github pages. THIS WILL be the visualization that is deployed, so make sure it's working!
 ```
