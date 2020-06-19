@@ -7,6 +7,6 @@
 ```
 sudo easy_install pip
 pip3 install --upgrade setuptools
-pip3 install -r requirements.txt
+pip3 install -r visualization/requirements.txt
 ```
 5. Validate with `python3 code/validation/test-formatting.py`
