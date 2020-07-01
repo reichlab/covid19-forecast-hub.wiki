@@ -1,20 +1,22 @@
 
-- header must include `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) and `forecast_date`, `target_end_date`
+- header must only include `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) and `forecast_date`, `target_end_date`
 - each row must have the same number of columns as header
-- `location` must be in [locations.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv)
+- `location` must be in "locations" column of [locations.csv](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv)
 - `target` must be in 
     ```r
-    paste(0:130, "day ahead inc death")
-    paste(0:130, "day ahead cum death")
     paste(1:20,  "wk ahead inc death")
     paste(1:20,  "wk ahead cum death")
     paste(0:130, "day ahead inc hosp")
+    paste(1:8, "wk ahead inc case")
     ```
-- the # in "# day ahead" or "# week ahead" must be integers (redundant)
 - `forecast_date` and `target_end_date` must be in YYYY-MM-DD format
 - `quantile` must be in 
     ```r
     c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
+    ```
+- `quantile` for county locations must be in 
+    ```r
+    c(0.025, 0.100, 0.250, 0.500, 0.750, 0.900, 0.975)
     ```
 - checks `quantile` must be an int or float in [0, 1]
 - checks `value` must be an int or float and non-negative
