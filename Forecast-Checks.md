@@ -17,7 +17,7 @@
     c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
     ```
 - checks `quantile` must be an int or float in [0, 1]
-- checks `value` must be an int or float
+- checks `value` must be an int or float and non-negative
 
 - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
 
