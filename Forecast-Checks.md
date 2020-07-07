@@ -9,6 +9,7 @@
     paste(0:130, "day ahead inc hosp")
     paste(1:8, "wk ahead inc case")
     ```
+  county locations should have only "case" targets
 - `forecast_date` and `target_end_date` must be in YYYY-MM-DD format
 - `quantile` must be in 
     ```r
