@@ -2,7 +2,7 @@
 
 1. Install Python3.x https://www.python.org/downloads/
 1. Clone the repository git clone https://github.com/reichlab/covid19-forecast-hub.git
-1. Add your files to `data-processed/<TeamName>-<ModelName>`
+1. Add your files to `data-processed/<model_abbr>`
 1. Run these commands for one-time setup from the root of this repository.
 ```bash
 sudo easy_install pip
