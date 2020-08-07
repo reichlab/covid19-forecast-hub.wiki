@@ -4,6 +4,16 @@ The visualization aggregates [daily reports containing death data from the JHU C
 ### Daily Truth Data
 We aggregate and format both [Cumulative Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Cumulative%20Deaths.csv) and [Incident Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Incident%20Deaths.csv) truth data from the JHU CSSE group. Although these `csv`s are not explicitly used in the visualization code, they match the "Actual" line in the visualization. This [python script creates](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/get-truth-data.py) these truth data csvs.
 
+### Weekly Truth Data
+Weekly cumulative counts are the reported values as of the Saturday of each week.  For example, the weekly cumulative count for the week ending Saturday, August 1, 2020 is equal to the reported daily cumulative count for Saturday, August 1, 2020.
+
+Weekly incident counts are calculated as the difference between consecutive weekly cumulative counts. For example, the weekly incident count for the week ending Saturday, August 1, 2020 is the difference between the weekly cumulative count for Saturday, August 1, 2020 and the weekly cumulative count for Saturday, July 25, 2020.
+
+### Aggregation to State and National Level
+The cumulative and incident counts at the state level are calculated by summing reported cumulative and incident counts in the JHU data file across all locations with the same value for the `Province_State` field. This includes some "county-level" records for which we do not request forecasts. These are records with a five-digit FIPS code beginning with `80` or `90`, corresponding to "Out of State" or "Unassigned" locations.  For this reason, the counts at the state level may in general be larger than the sum of the counts for the counties within a given state.
+
+The counts at the national level are calculated as the sum of counts for all locations in the JHU data file. This includes counts for the Diamond Princess cruise ship, and so the counts for the state level again do not sum to the counts for the national level.
+
 ### Visualization Truth Data
 The `Actual` line in the visualization is based on [the JHU CSSE group](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv) truth data. The visualization uses this [Cumulative Death JSON](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/covid-csv-tools/dist/truth/Cumulative%20Deaths.json), and this [Incident Death JSON](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/covid-csv-tools/dist/truth/Incident%20Deaths.json). This [python script creates](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/zoltar-truth-data.py) these JSONS.
 
