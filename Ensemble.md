@@ -12,6 +12,14 @@ pip install pandas
 
 R packages:
 
+* The `quantgen` package by Ryan Tibshirani.  Follow the instructions at https://github.com/ryantibs/quantgen.
+
+* Other packages: `tidyverse, MMWRweek, magrittr, Matrix, NlcOptim, zeallot, googledrive, yaml, here`.  In an R session, run the following:
+
+```
+install.packages(c("tidyverse", "MMWRweek", "magrittr", "Matrix", "NlcOptim", "zeallot", "googledrive", "yaml", "here"))
+```
+
 * The `covidEnsembles` package.  Clone the [repository](https://github.com/reichlab/covidEnsembles) and install as an R package.  In a terminal, you can run the following commands:
 
 ```
@@ -24,15 +32,6 @@ R CMD INSTALL covidEnsembles
 ```
 git clone https://github.com/reichlab/covidData
 ```
-
-* The `quantgen` package by Ryan Tibshirani.  Follow the instructions at https://github.com/ryantibs/quantgen.
-
-* Other packages: `tidyverse, MMWRweek, magrittr, Matrix, NlcOptim, zeallot, googledrive, yaml, here`.  In an R session, run the following:
-
-```
-install.packages(c("tidyverse", "MMWRweek", "magrittr", "Matrix", "NlcOptim", "zeallot", "googledrive", "yaml", "here"))
-```
-
 
 
 # Weekly ensemble build
