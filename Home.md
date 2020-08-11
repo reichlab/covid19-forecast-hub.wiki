@@ -11,7 +11,8 @@ Welcome to the covid19-forecast-hub wiki!
    * [Running Checks Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Running-Checks-Locally)
 * Truth Data
    * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
-* Building the Visualization
+* Weekly ensemble reslease
+   * [Building the ensemble forecast](https://github.com/reichlab/covid19-forecast-hub/wiki/Ensemble-makefile)
    * [Building the Visualization Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally)
    * [Building the Visualization with Docker](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-Visualization-with-Docker)
 * Developer
