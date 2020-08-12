@@ -1,5 +1,17 @@
 ### Truth Data Source
-The visualization aggregates [daily reports containing death data from the JHU CSSE group](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv) as the gold standard reference data for deaths in the US. 
+The [COVID-19 Forecast Hub](http://covid19forecasthub.org/) 
+collates 
+[daily deaths](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv)
+and [confirmed cases](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_US.csv) 
+from the Johns Hopkins University's (JHU) 
+[Center for System Science and Engineering (CSSE)](https://systems.jhu.edu/) group's 
+[COVID-19 github repository](https://github.com/CSSEGISandData/COVID-19) 
+as the gold standard reference data for deaths in the US. 
+
+We also collate 
+[NYTimes](https://github.com/nytimes/covid-19-data) and 
+[USAFacts](https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/) 
+for comparison to JHU.
 
 ### Daily Truth Data
 We aggregate and format both [Cumulative Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Cumulative%20Deaths.csv) and [Incident Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Incident%20Deaths.csv) truth data from the JHU CSSE group. Although these `csv`s are not explicitly used in the visualization code, they match the "Actual" line in the visualization. This [python script creates](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/get-truth-data.py) these truth data csvs.
