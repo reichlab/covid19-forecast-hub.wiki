@@ -35,4 +35,4 @@ The [actual data the visualization uses (Forecasts + Truth Data) is in this fold
 The Zoltar truth data is created with [this python script](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/zoltar-truth-data.py) and can be found [here](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/zoltar-truth.csv).
 
 ### Truth Data Update Schedule
-All truth data are [updated every 6 hours through Github Action CI](https://github.com/reichlab/covid19-forecast-hub/actions?query=workflow%3A%22Trigger+zoltar+upload%22).
+JHU truth data are [updated every 6 hours through Github Action CI](https://github.com/reichlab/covid19-forecast-hub/actions?query=workflow%3A%22Trigger+zoltar+upload%22) while NYTimes and USAFacts are updated manually and sporadically.
