@@ -4,10 +4,11 @@ You will need Python 3 and R 3.x or 4.x, as well as the packages listed below:
 
 Python packages:
 
-* `pandas`. To install, run the following in a terminal:
+* `pandas` and `requests`. To install, run the following in a terminal:
 
 ```
 pip install pandas
+pip install requests
 ```
 
 R packages:
@@ -33,13 +34,12 @@ R CMD INSTALL covidEnsembles
 git clone https://github.com/reichlab/covidData
 ```
 
-
 # Weekly ensemble build
 
 The following instructions can be used to build the weekly COVID-19 Forecast Hub ensemble.
 
 1. Clone a version of the `covid19-forecast-hub` repository on your local machine. This should be either a fork or a temporary branch of the actual repository.
-1. Clone the [`covidData` repository](https://github.com/reichlab/covidData).
+1. Clone the [`covidData` repository](https://github.com/reichlab/covidData). If you are cloing this repo for the first time on your machine, you will need to manually create a `covidData/data-raw/JHU` directory and leave it empty.
 1. In a terminal window, navigate to `covidData/code/data-processing/` and run the `make all` command.
 1. Clone the [`covidEnsembles` repository](https://github.com/reichlab/covidEnsembles).
 1. In a terminal window, navigate to `covidEnsembles/code/application/weekly-ensemble/` and run the `make all` command.
