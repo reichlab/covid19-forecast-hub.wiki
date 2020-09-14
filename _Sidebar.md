@@ -10,6 +10,8 @@
    * [Running Checks Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Running-Checks-Locally)
 * Truth Data
    * [Truth Data Overview](https://github.com/reichlab/covid19-forecast-hub/wiki/Truth-Data)
+* Baseline model
+   * [Building the baseline](https://github.com/reichlab/covid19-forecast-hub/wiki/Baseline-model)
 * Weekly ensemble release
    * [Building the ensemble](https://github.com/reichlab/covid19-forecast-hub/wiki/Ensemble)
    * [Building the Visualization Locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Building-the-Visualization-Locally)
