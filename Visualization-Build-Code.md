@@ -13,7 +13,7 @@ npm run test
 ```
 Then, the testing script above, which can be found in [./visualization/scripts/test-data.js](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/scripts/test-data.js), is run. This script iterates through every metadata file and checks if the metadata files are present and readable. This test is somewhat redundant because we already have these validation checks in place. However, validation checks use `pyyaml` and this script double check readability with `js-yaml`. Note that this script is the same as `mocha ./scripts/test-data.js -R min`. 
 ```
-yarn run parse-data
+npm run parse-data
 ```
 This script begins the data wrangling process to reformat forecasts to the visualization JSON. It creates a new `./data` folder in the `./visualization` directory. In the `./data` directory, there are two sub directories: `Cumulative Deaths` and `Incident Deaths`. The contents of directories are identical (for now). Each directory has a bunch of folders with different models. The name format for the model folders is `TeamAbbr-ModelAbbr` found directly in the model's metadata. The `metadata.txt` contains each model's `name` (full name), `description` (from `methods` in the metadata file), and `url`. The forecasts for each model are named in the format `YYYYEW.csv` where `YYYY` is forecast year and `EW` is the current [epidemiological week](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). All renaming is executed automatically with this script. 
 ```
@@ -32,10 +32,10 @@ cd ../visualization
 rm -rf ./vis-master/data
 mv ./data ./vis-master
 ```
-This script replaces the `./vis-master/data` directory with the new data in `./visualization/data`. All other visualization code will be executed in `./vis-master`.
+These commands replaces the `./vis-master/data` directory with the new data in `./visualization/data`. All other visualization code will be executed in `./vis-master`.
 ```
 cd ./vis-master
-yarn run parse # Parse visualization data to json
+npm run parse-viz-master # Parse visualization data to json
 ```
 This script ultimately parses through the `./vis-master/data` to create [these visualization data](https://github.com/reichlab/covid19-forecast-hub/tree/master/visualization/vis-master/src/assets/data) These JSONs are the data that are rendered in the D3 visualization. Here are the high-level steps of this script:
 1. [./vis-master/scripts/parse.js](https://github.com/reichlab/covid19-forecast-hub/blob/master/visualization/vis-master/scripts/parse.js) is executed
