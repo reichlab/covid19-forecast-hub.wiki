@@ -30,3 +30,8 @@
 
 - validates quantiles as a group:
     - there must be exactly one point prediction for each `location/target` pair
+
+- validates if the prediction `value` for a location is at least less than the population of that location. 
+  - this check is run for all forecast submissions for all targets (in/cum deaths/cases).
+  - the population truth data is present in [the locations.csv file](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv). 
+  - To check which predictions are violating, check the logs in the Github Actions build do your PR and it should be printed.
