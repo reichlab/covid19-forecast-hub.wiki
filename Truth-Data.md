@@ -16,6 +16,8 @@ for comparison to JHU.
 ### Daily Truth Data
 We aggregate and format both [Cumulative Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Cumulative%20Deaths.csv) and [Incident Death](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/truth-Incident%20Deaths.csv) truth data from the JHU CSSE group. Although these `csv`s are not explicitly used in the visualization code, they match the "Actual" line in the visualization. This [python script creates](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-truth/get-truth-data.py) these truth data csvs.
 
+For truths from NYTimes and USAFacts, there are scripts in both R and Python that downloads and perform aggregation, which can be found in [data-truth/nytimes/](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-truth/nytimes) and [data-truth/usafacts/](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-truth/usafacts)
+
 ### Weekly Truth Data
 Weekly cumulative counts are the reported values as of the Saturday of each week.  For example, the weekly cumulative count for the week ending Saturday, August 1, 2020 is equal to the reported daily cumulative count for Saturday, August 1, 2020.
 
