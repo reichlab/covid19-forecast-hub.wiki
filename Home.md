@@ -24,3 +24,4 @@ Welcome to the covid19-forecast-hub wiki!
    * [Deploying the Visualization](https://github.com/reichlab/covid19-forecast-hub/wiki/Deploying-the-Visualization)
    * [Maintaining the Visualization](https://github.com/reichlab/covid19-forecast-hub/wiki/Visualization-Build-Code)
    * [Maintaining CI with Github Actions](https://github.com/reichlab/covid19-forecast-hub/wiki/CI-setup)
+   * [Add a new target to the Hub](https://github.com/reichlab/covid19-forecast-hub/wiki/Add-a-new-target-to-the-hub)
