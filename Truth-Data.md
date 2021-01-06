@@ -30,6 +30,8 @@ Weekly incident counts are calculated as the difference between consecutive week
 ### Aggregation to State and National Level
 The cumulative and incident counts at the state level are calculated by summing reported cumulative and incident counts in the JHU data file across all locations with the same value for the `Province_State` field. This includes some "county-level" records for which we do not request forecasts. These are records with a five-digit FIPS code beginning with `80` or `90`, corresponding to "Out of State" or "Unassigned" locations.  For this reason, the counts at the state level may in general be larger than the sum of the counts for the counties within a given state.
 
+Special case: DC is recorded in the truth data with both county code 11001 and state code 11. We have made the decision to omit the county level data since it is duplicated by the state level data.
+
 The counts at the national level are calculated as the sum of counts for all locations in the JHU data file. This includes counts for the Diamond Princess cruise ship, and so the counts for the state level again do not sum to the counts for the national level.
 
 ### Visualization Truth Data
