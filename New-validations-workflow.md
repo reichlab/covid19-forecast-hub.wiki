@@ -5,7 +5,7 @@ The new workflow removed the bottleneck of cloning the _entire_ repository (that
 ## Workflow
 The following steps explain the new workflow. 
 
-1. Clone _only_ the validations code that is present in the [validations repository](https://github.com/hannanabdul55/covid19-forecast-hub-validations).  
+1. Clone _only_ the validations code that is present in the [validations repository](https://github.com/reichlab/covid19-forecast-hub-validations).  
 1. Run the script `main.py` that does the following - 
    1. Download all the changed files in the PR into a temporary `forecasts` directory.
    1. Segregate all files changed into **forecast files**, **metadata files**, and **other files**.
