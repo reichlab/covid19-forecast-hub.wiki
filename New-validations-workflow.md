@@ -1,6 +1,6 @@
 ## What is the new workflow? 
 
-The new workflow removed the bottleneck of cloning the _entire_ repository (that as of writing, takes ~15 minutes) on Github Actions to run a validation on a forecast added as part of a PR. 
+The new workflow removed the bottleneck of cloning the _entire_ repository (that as of writing, takes ~15 minutes) on Github Actions to run a validation on a forecast added as part of a PR. The new workflow now takes ~1 minute to run completely on a PR with a single forecast file change. 
 
 ## Workflow
 The following steps explain the new workflow. 
