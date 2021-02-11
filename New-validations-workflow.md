@@ -10,7 +10,7 @@ The following steps explain the new workflow.
    1. Download all the changed files in the PR into a temporary `forecasts` directory.
    1. Segregate all files changed into **forecast files**, **metadata files**, and **other files**.
    1. Add appropriate labels to the PR based on the files changed. Details are available in the [labels](#Labels) section.  
-   1. Run forecast validations on **forecast** files. 
+   1. Run forecast validations on **forecast** files. Details on the data format is present [here](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed#data-formatting) and on the validations, [here](https://github.com/reichlab/covid19-forecast-hub/wiki/Forecast-Checks).
    1. Run metadata validations on **metadata** files. 
    1. If any errors occur during forecast/metadata validations, fail the PR and add a comment specifying that there were validation errors. 
    1. If no errors, _dont_ add any comment and the tick mark indicates that everything looks good. 
