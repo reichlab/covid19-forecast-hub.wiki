@@ -20,7 +20,8 @@
     c(0.025, 0.100, 0.250, 0.500, 0.750, 0.900, 0.975)
     ```
 - checks `quantile` must be an int or float in [0, 1]
-- checks `value` must be an int or float and non-negative
+- checks `value` must be an int or float and non-negative, except for retractions as detailed below
+  - **Forecast retractions**: If you want to retract some existing forecast rows in a file, you can do so by specifying `NULL` (no quote marks), not `NA`, `None`, or anything else. More details are mentioned [here](http://docs-zoltardata-staging.s3-website-us-east-1.amazonaws.com/FileFormats/#retracted-predictions).  
 
 - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
 
