@@ -10,7 +10,7 @@
     paste(1:8, "wk ahead inc case")
     ```
   county locations should have only "case" targets
-- `forecast_date` and `target_end_date` must be in YYYY-MM-DD format
+- `forecast_date` and `target_end_date` must be in YYYY-MM-DD format. Additionally, `forecast_date` should be within ±1 day of the date mentioned in the forecast filename. E.g. - A file in `data-processed/model/2021-04-12-model.csv` should have `forecast_date` within `2021-04-11` - `2021-04-13`. 
 - `quantile` must be in 
     ```r
     c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99)
@@ -24,14 +24,14 @@
 
 - validates date alignment as documented in the issue [add additional validations](https://github.com/reichlab/covid19-forecast-hub/issues/56)
 
-- validates quantiles and values (i.e,. at the prediction level):
+- validates quantiles and values (i.e., at the prediction level):
     - checks that entries in `value` must be non-decreasing as quantiles increase
     - checks that elements in the `quantile` are unique
 
 - validates quantiles as a group:
     - there must be exactly one point prediction for each `location/target` pair
 
-- validates if the prediction `value` for a location is at least less than the population of that location. 
+- Validates if the prediction `value` for a location is at least less than that location's population. 
   - this check is run for all forecast submissions for all targets (in/cum deaths/cases).
   - the population truth data is present in [the locations.csv file](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-locations/locations.csv). 
-  - To check which predictions are violating, check the logs in the Github Actions build do your PR and it should be printed.
+  - To check which predictions are violating, check the logs in the Github Actions build of your PR and the invalid predictions should be printed there.
