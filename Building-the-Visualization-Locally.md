@@ -29,13 +29,7 @@ These are automatically installed when you run the [one time setup](#one-time-se
 ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 1. Install python3 ```brew install python3```
 1. [Install node using nvm](https://medium.com/@jamesauble/install-nvm-on-mac-with-brew-adb921fb92cc)
-1. Use Node 10.2
-```
-# Install and use Node v10.2
-nvm install 10.2
-nvm use 10.2
-```
-5. Install yarn ```brew install yarn```
+
 6. Run one-time setup 
 ```
 cd ./visualization
