@@ -39,7 +39,13 @@ git clone https://github.com/reichlab/covidData
 The following instructions can be used to build the weekly COVID-19 Forecast Hub ensemble.
 
 1. Clone a version of the `covid19-forecast-hub` repository on your local machine. This should be either a fork or a temporary branch of the actual repository.
-1. Clone the [`covidData` repository](https://github.com/reichlab/covidData). If you are cloing this repo for the first time on your machine, you will need to manually create a `covidData/data-raw/JHU` directory and leave it empty.
-1. In a terminal window, navigate to `covidData/code/data-processing/` and run the `make all` command.
-1. Clone the [`covidEnsembles` repository](https://github.com/reichlab/covidEnsembles).
-1. In a terminal window, navigate to `covidEnsembles/code/application/weekly-ensemble/` and run the `make all` command.
+2. Clone the [`covidData` repository](https://github.com/reichlab/covidData). If you are cloing this repo for the first time on your machine, you will need to manually create a `covidData/data-raw/JHU` directory and leave it empty.
+3. In a terminal window, navigate to `covidData/code/data-processing/` and run the `make all` command.
+4. Clone the [`covidEnsembles` repository](https://github.com/reichlab/covidEnsembles).
+5. Create a tag for the repository for the current week's ensemble build inputs using commands similar to those below with suitable adjustments of the dates:
+```
+git pull origin master
+git tag -a 2021-04-19-COVIDhub-ensemble -m "2021-04-19-COVIDhub-ensemble build inputs"
+git push origin 2021-04-19-COVIDhub-ensemble
+```
+6. In a terminal window, navigate to `covidEnsembles/code/application/weekly-ensemble/` and run the `make all` command.
