@@ -30,7 +30,7 @@
     - checks that elements in the `quantile` are unique
 
 - validates quantiles as a group:
-    - there must be exactly one point prediction for each `location/target` pair
+    - there must be zero or one point prediction for each `location/target` pair
 
 - Validates if the prediction `value` for a location is at least less than that location's population. 
   - this check is run for all forecast submissions for all targets (in/cum deaths/cases).
