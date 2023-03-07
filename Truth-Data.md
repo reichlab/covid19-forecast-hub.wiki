@@ -2,7 +2,7 @@
 
 This page contains information for developers interested in how the Forecast Hub truth data are updated and validated.
 
-As of February 20, 2023 we are no longer collecting data or analyzing COVID-19 cases. As of March 10, 2023, Johns Hopkins University's (JHU) Center for System Science and Engineering (CSSE) will no longer report COVID-19 cases or deaths.
+As of February 20, 2023 we are no longer collecting data or analyzing COVID-19 cases and as of March 6, 2023 we are no longer collecting data or analyzing COVID-19 deaths. As of March 10, 2023, Johns Hopkins University's (JHU) Center for System Science and Engineering (CSSE) will no longer report COVID-19 cases or deaths.
 
 ### Truth generation schedule and scripts
 The automated GitHub Action updates the truth weekly at 12pm on Sundays. The configuration for the workflow can be found [here](https://github.com/reichlab/covid19-forecast-hub/blob/master/.github/workflows/active_update_truth_weekly.yml). This workflow calls multiple packages and their functions, as well as stand alone scripts to generate multiple truth data files to be consumed by different endpoints:
