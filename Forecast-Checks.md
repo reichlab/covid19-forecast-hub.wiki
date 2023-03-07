@@ -1,4 +1,4 @@
-Note: As of February 20, 2023 we are no longer collecting data or analyzing COVID-19 cases.  
+_Note:_ As of February 20, 2023 we are no longer collecting data or analyzing COVID-19 cases and as of March 6, 2023 we are no longer collecting data or analyzing COVID-19 deaths.  
 
 - header must minimarlly include `location`, `target`, `type`, `quantile`, `value` (required for zoltpy) and `forecast_date`, `target_end_date`
 - each row must have the same number of columns as header
